@@ -7,13 +7,13 @@ public class Product {
 	private int quantity;
 	
 	
-	static double total(Product p) {
-		return p.price * p.quantity;
+	public double total() {
+		return price * quantity;
 	}
 
-	static double updatePrice(Product p,double percentage) {
-		var newPrice = p.price += p.price * percentage / 100.0;
-		p.setPrice(newPrice);
+	public double updatePrice(double percentage) {
+		var newPrice = price +=price * percentage / 100.0;
+		this.setPrice(newPrice);
 		return newPrice;
 	}
 
